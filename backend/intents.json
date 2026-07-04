@@ -1,0 +1,140 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": ["hi", "hello", "hey", "good morning", "namaste", "hii", "hello there"],
+      "responses": ["Namaste! Main LPU Assistant hoon. Aap fees, hostel, exam, courses, placement, library, sports, canteen ya transport se related kuch bhi pooch sakte ho."]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": ["bye", "goodbye", "see you", "thanks bye", "ok bye"],
+      "responses": ["Dhanyavaad! Agar aur koi sawaal ho to phir se pooch lena. All the best!"]
+    },
+    {
+      "tag": "fees",
+      "patterns": [
+        "fees structure kya hai", "fee kitni hai", "tuition fees", "semester fee kitna hai",
+        "fees ki jankari do", "how much is the fee", "fee details", "scholarship kaise milegi",
+        "fee payment date", "fee", "fees", "total fees kitni hogi", "yearly fee kitni hai",
+        "fee installment", "fee kaise pay kare", "admission fee kitni hai",
+        "bca fees kitni hai", "mca fees kitni hai", "btech fees kitni hai",
+        "bca ki fees kya hai", "mca ki fees kya hai", "btech ki fees kya hai",
+        "course wise fees batao", "sabhi course ki fees alag alag batao"
+      ],
+      "responses": [
+        "Course ke hisaab se LPU ki approx fees (2026-27 session) ye rahi:\n\n• BCA (Regular, 3 saal): ₹80,000/semester — total ₹4.8 Lakh. Specialized BCA (Data Science/AI-ML/Cyber Security): ₹1.2 Lakh/semester — total ₹7.2 Lakh.\n\n• MCA (2 saal): ₹78,000/semester + ₹2,500 exam fee — total approx ₹3.2 Lakh.\n\n• B.Tech CSE (4 saal): base ₹1.2 Lakh/semester — total ₹9.6 Lakh. Specialized/advanced branches ₹1.5-4.5 Lakh/semester tak ja sakti hain.\n\nYe sab approximate figures hain aur LPUNEST score ke basis pe 30-50% tak scholarship discount mil sakta hai. Exact aur latest fees ke liye LPU official fee portal (lpu.in) check karo."
+      ]
+    },
+    {
+      "tag": "hostel",
+      "patterns": [
+        "hostel facility kya hai", "hostel rules", "hostel fees", "room allotment kaise hota hai",
+        "mess ka khana kaisa hai", "hostel me wifi hai kya", "hostel timing",
+        "hostel", "hostel kaisa hai", "room kaisa milta hai", "hostel curfew time",
+        "girls hostel", "boys hostel", "AC hostel", "non ac hostel"
+      ],
+      "responses": [
+        "LPU mein AC aur Non-AC dono hostel options available hain. Har block mein wifi, mess, laundry aur gym facility hai. Hostel timing curfew ke saath fixed hoti hai (usually raat 10-11 baje tak). Detailed rules hostel warden office se milte hain."
+      ]
+    },
+    {
+      "tag": "exam",
+      "patterns": [
+        "exam schedule kab hai", "exam date sheet", "mid term kab hai", "end term exam kab hoga",
+        "exam timetable", "result kab aayega", "reappear exam",
+        "exam", "exams", "datesheet kab aayega", "paper kab hai", "marks kab aayenge",
+        "backlog exam", "improvement exam"
+      ],
+      "responses": [
+        "Exam schedule UMS (University Management System) portal pe update hota hai. Mid-term aur End-term dates semester start hone ke baad announce hoti hain. Apna latest datesheet UMS login karke check karo."
+      ]
+    },
+    {
+      "tag": "courses",
+      "patterns": [
+        "kaunse courses available hain", "mca me kya padhaya jata hai", "btech branches",
+        "course details do", "subjects kya hain", "syllabus kya hai", "credits system",
+        "bca", "mca", "btech", "b.tech", "bba", "mba", "bsc", "msc", "bcom", "b.com",
+        "bca course details", "mca kaise hai", "bca ke baare me batao", "which courses",
+        "kaunsa course achha hai", "course list", "degree programs kaunse hain",
+        "branches kya kya hain engineering me"
+      ],
+      "responses": [
+        "LPU mein Engineering, Management, MCA, BCA, Law, Design, Agriculture jaise 50+ programs available hain. BCA ek 3-year UG program hai aur MCA ek 2-year PG program hai — dono mein Programming, DBMS, AI/ML, Web Development, Networking jaise subjects hote hain. Detailed syllabus UMS ya official LPU website pe milega."
+      ]
+    },
+    {
+      "tag": "placement",
+      "patterns": [
+        "placement kaisi hai", "placement statistics", "companies aati hain kya",
+        "average package kitna hai", "highest package", "placement cell contact",
+        "placement", "job milegi kya", "campus placement", "internship milti hai kya",
+        "top recruiters kaun hai", "job opportunities"
+      ],
+      "responses": [
+        "LPU mein 3000+ companies placement drive ke liye aati hain jaise TCS, Infosys, Amazon, Microsoft. Average package course ke hisaab se 4-6 LPA aur highest package 1 crore+ tak record hua hai. Placement cell se career.lpu.in pe details milti hai."
+      ]
+    },
+    {
+      "tag": "contact",
+      "patterns": [
+        "department contact number", "kisse contact karu", "admission office contact",
+        "helpline number", "email id kya hai",
+        "contact", "contact number", "phone number", "email", "support number"
+      ],
+      "responses": [
+        "General queries ke liye LPU helpline: 01824-517000 par contact kar sakte ho, ya official website lpu.in pe 'Contact Us' section check karo. Specific department ke liye respective HOD office se contact karna better rahega."
+      ]
+    },
+    {
+      "tag": "library",
+      "patterns": [
+        "library timing kya hai", "library kab khulti hai", "library me kitni books hain",
+        "library", "library hours", "book issue kaise hota hai", "library card kaise banega",
+        "digital library hai kya", "e-books available hain kya"
+      ],
+      "responses": [
+        "LPU library subah 8 baje se raat 12 baje tak khuli rehti hai (exam season mein 24x7). Yahan lakhon books, journals aur digital resources available hain. Book issue karne ke liye student ID card chahiye hota hai."
+      ]
+    },
+    {
+      "tag": "sports",
+      "patterns": [
+        "sports facility kya hai", "sports complex", "gym timing", "cricket ground hai kya",
+        "sports", "swimming pool hai kya", "indoor games", "sports scholarship",
+        "football ground", "basketball court"
+      ],
+      "responses": [
+        "LPU mein world-class sports complex hai jisme cricket ground, football field, basketball court, swimming pool, gym aur indoor games (badminton, table tennis) ki facility hai. Sports mein excel karne walon ke liye special sports scholarship bhi milti hai."
+      ]
+    },
+    {
+      "tag": "canteen",
+      "patterns": [
+        "canteen kaisa hai", "canteen timing", "khana kaisa milta hai", "food court",
+        "canteen", "mess vs canteen", "canteen me kya milta hai", "food price kitna hai canteen me"
+      ],
+      "responses": [
+        "LPU campus mein multiple food courts aur canteens hain jisme North Indian, South Indian, Chinese, fast food sab available hai. Prices student-friendly hote hain aur timing generally subah 8 se raat 11 baje tak hoti hai."
+      ]
+    },
+    {
+      "tag": "transport",
+      "patterns": [
+        "bus facility hai kya", "transport kaisa hai", "college bus timing",
+        "transport", "bus route kya hai", "campus se station tak bus milti hai kya",
+        "cab facility"
+      ],
+      "responses": [
+        "LPU apni khud ki bus service provide karta hai jo nearby cities aur railway station tak connect karti hai. Bus routes aur timing LPU transport office ya app se check kar sakte ho."
+      ]
+    },
+    {
+      "tag": "unknown",
+      "patterns": [],
+      "responses": [
+        "Sorry, mujhe ye sawaal samajh nahi aaya. Aap fees, hostel, exam, courses, placement, library, sports, canteen, transport ya contact info se related pooch sakte ho."
+      ]
+    }
+  ]
+}
